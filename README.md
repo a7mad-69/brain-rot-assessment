@@ -26,17 +26,17 @@ Users complete a 10-question assessment and receive personalized predictions, pr
 ### Landing Page
 A modern and responsive interface introducing the assessment.
 
-![Landing Page](images/landing.png)
+![Landing Page](images/Landing.png)
 
 ### Interactive Questionnaire
 A 10-question assessment covering users' digital habits and lifestyle.
 
-![Questionnaire](images/questionnaire.png)
+![Questionnaire](images/Questionnaire.png)
 
 ### Prediction Results
 Personalized classification results, probability distributions, behavioral insights, and recommendations.
 
-![Prediction Results](images/results.png)
+![Prediction Results](images/Results.png)
 
 ## Key Features
 
