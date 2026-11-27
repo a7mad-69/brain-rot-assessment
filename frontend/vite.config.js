@@ -4,5 +4,6 @@ import react from '@vitejs/plugin-react'
 // In development, /api/* is proxied to the FastAPI server so no CORS setup is needed.
 export default defineConfig({
   plugins: [react()],
+  base: "/brain-rot-assessment/",
   server: { port: 5173, proxy: { '/api': 'http://127.0.0.1:8000' } },
 })
