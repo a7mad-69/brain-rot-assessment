@@ -21,6 +21,23 @@ Brain Rot Assessment transforms a data science project into an interactive web a
 
 Users complete a 10-question assessment and receive personalized predictions, probability distributions, behavioral insights, and recommendations.
 
+## Application Screenshots
+
+### Landing Page
+A modern and responsive interface introducing the assessment.
+
+![Landing Page](images/landing.png)
+
+### Interactive Questionnaire
+A 10-question assessment covering users' digital habits and lifestyle.
+
+![Questionnaire](images/questionnaire.png)
+
+### Prediction Results
+Personalized classification results, probability distributions, behavioral insights, and recommendations.
+
+![Prediction Results](images/results.png)
+
 ## Key Features
 
 - Interactive 10-question assessment
